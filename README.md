@@ -27,7 +27,7 @@
 
 1. Beat Saber を 1.47.0 に合わせる (BSManager などのバージョン管理ツールを推奨)
 2. BSIPA と上記の依存 MOD をインストールする
-3. [Releases](https://github.com/denpadokei/DathBomb/releases) から `DathBomb-3.0.0-bs1.47.0.zip` をダウンロードし、`Plugins` と `UserData` フォルダをゲームフォルダへ上書きコピーする
+3. [Releases](https://github.com/denpadokei/DathBomb/releases) から `DathBomb-4.0.0-bs1.47.0.zip` をダウンロードし、`Plugins` と `UserData` フォルダをゲームフォルダへ上書きコピーする
 
 ## 使い方
 
