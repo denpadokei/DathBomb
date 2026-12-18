@@ -21,7 +21,7 @@
 | 項目 | 内容 |
 | --- | --- |
 | Beat Saber | 1.47.0 |
-| 依存 MOD | BSIPA 4.3.6 / SiraUtil 3.2.0 / BeatSaberMarkupLanguage 1.12.5 / SongCore 3.15.3 |
+| 依存 MOD | BSIPA 4.3.8 / SiraUtil 3.5.1 / BeatSaberMarkupLanguage 1.14.3 / SongCore 3.17.0 |
 
 ## インストール
 
