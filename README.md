@@ -20,14 +20,14 @@
 
 | 項目 | 内容 |
 | --- | --- |
-| Beat Saber | 1.40.8 |
-| 依存 MOD | BSIPA 4.3.6 / SiraUtil 3.2.0 / BeatSaberMarkupLanguage 1.12.5 / SongCore 3.15.3 |
+| Beat Saber | 1.47.0 |
+| 依存 MOD | BSIPA 4.3.8 / SiraUtil 3.5.1 / BeatSaberMarkupLanguage 1.14.3 / SongCore 3.17.0 |
 
 ## インストール
 
-1. Beat Saber を 1.40.8 に合わせる (BSManager などのバージョン管理ツールを推奨)
+1. Beat Saber を 1.47.0 に合わせる (BSManager などのバージョン管理ツールを推奨)
 2. BSIPA と上記の依存 MOD をインストールする
-3. [Releases](https://github.com/denpadokei/DathBomb/releases) から `DathBomb-3.0.0-bs1.40.8.zip` をダウンロードし、`Plugins` と `UserData` フォルダをゲームフォルダへ上書きコピーする
+3. [Releases](https://github.com/denpadokei/DathBomb/releases) から `DathBomb-4.0.0-bs1.47.0.zip` をダウンロードし、`Plugins` と `UserData` フォルダをゲームフォルダへ上書きコピーする
 
 ## 使い方
 

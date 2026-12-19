@@ -30,9 +30,10 @@ namespace DathBomb.Models
                 this._rootCanvas.gameObject.layer = 5;
                 this._text = new GameObject("text", typeof(TextMeshPro)).GetComponent<TextMeshPro>();
                 this._text.rectTransform.SetParent(this._rootCanvas.transform as RectTransform, false);
-                if (this._fontAssetReader.MainFont != null)
+                var mainFont = this._fontAssetReader != null ? this._fontAssetReader.MainFont : null;
+                if (mainFont != null)
                 {
-                    this._text.font = this._fontAssetReader.MainFont;
+                    this._text.font = mainFont;
                 }
                 this._text.alignment = TextAlignmentOptions.Center;
                 this._text.fontSize = 30;
